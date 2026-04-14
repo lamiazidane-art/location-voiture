@@ -1,0 +1,245 @@
+
+
+/* ========== DARK MODE EXTENDED STYLES ========== */
+
+/* Cards and Containers */
+:root.dark-mode .stat-card,
+:root.dark-mode .card,
+:root.dark-mode .section-box {
+    background: #2d2d2d;
+    border-color: #404040;
+    color: #e0e0e0;
+}
+
+:root.dark-mode .detail-item {
+    background: #262626;
+    border-color: #404040;
+}
+
+/* Forms and Inputs */
+:root.dark-mode form input[type="text"],
+:root.dark-mode form input[type="email"],
+:root.dark-mode form input[type="password"],
+:root.dark-mode form input[type="tel"],
+:root.dark-mode form input[type="date"],
+:root.dark-mode form select,
+:root.dark-mode textarea {
+    background: #2d2d2d;
+    color: #e0e0e0;
+    border-color: #404040;
+}
+
+:root.dark-mode form input[type="text"]:focus,
+:root.dark-mode form input[type="email"]:focus,
+:root.dark-mode form input[type="password"]:focus,
+:root.dark-mode form input[type="tel"]:focus,
+:root.dark-mode form input[type="date"]:focus,
+:root.dark-mode form select:focus,
+:root.dark-mode textarea:focus {
+    background: #333333;
+    border-color: #5578a0;
+    box-shadow: 0 0 0 3px rgba(85, 120, 160, 0.1);
+}
+
+:root.dark-mode form input::placeholder,
+:root.dark-mode form textarea::placeholder {
+    color: #888888;
+}
+
+/* Tables */
+:root.dark-mode table {
+    background: #2d2d2d;
+    color: #e0e0e0;
+}
+
+:root.dark-mode table th {
+    background: #262626;
+    color: #e0e0e0;
+    border-color: #404040;
+}
+
+:root.dark-mode table td {
+    border-color: #404040;
+}
+
+:root.dark-mode table tbody tr:hover {
+    background: #333333;
+}
+
+/* Footer */
+:root.dark-mode footer,
+:root.dark-mode .site-footer {
+    background: #1f1f1f;
+    color: #b0b0b0;
+    border-top: 1px solid #404040;
+}
+
+:root.dark-mode .site-footer a {
+    color: #7b9cbd;
+}
+
+:root.dark-mode .site-footer a:hover {
+    color: #5578a0;
+}
+
+/* Buttons */
+:root.dark-mode .btn-secondary,
+:root.dark-mode button:not(.btn-primary):not(.btn-success) {
+    background: #2d2d2d;
+    color: #e0e0e0;
+    border-color: #404040;
+}
+
+:root.dark-mode .btn-secondary:hover,
+:root.dark-mode button:not(.btn-primary):not(.btn-success):hover {
+    background: #333333;
+    border-color: #5578a0;
+}
+
+/* Section headers */
+:root.dark-mode h1,
+:root.dark-mode h2,
+:root.dark-mode h3,
+:root.dark-mode h4,
+:root.dark-mode h5,
+:root.dark-mode h6 {
+    color: #e0e0e0;
+}
+
+/* Links */
+:root.dark-mode a {
+    color: #7b9cbd;
+}
+
+:root.dark-mode a:hover {
+    color: #9db5d4;
+}
+
+/* Modals and Overlays */
+:root.dark-mode .modal,
+:root.dark-mode .dialog {
+    background: #2d2d2d;
+    color: #e0e0e0;
+}
+
+:root.dark-mode .overlay {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+/* Status Badges */
+:root.dark-mode .status-badge {
+    background: #333333;
+    color: #e0e0e0;
+    border: 1px solid #404040;
+}
+
+:root.dark-mode .status-en_attente {
+    background: #3d3a0f;
+    color: #ffd700;
+    border-color: #6b6810;
+}
+
+:root.dark-mode .status-confirmee {
+    background: #0f3d1f;
+    color: #90ee90;
+    border-color: #1a6b2a;
+}
+
+:root.dark-mode .status-annulee {
+    background: #3d0f0f;
+    color: #ff6b6b;
+    border-color: #6b1a1a;
+}
+
+:root.dark-mode .status-terminee {
+    background: #0f2d3d;
+    color: #6be0ff;
+    border-color: #1a5a7b;
+}
+
+/* Info boxes and alerts */
+:root.dark-mode .info-box,
+:root.dark-mode .alert,
+:root.dark-mode .warning,
+:root.dark-mode .success,
+:root.dark-mode .error {
+    background: #2d2d2d;
+    border-left-color: #5578a0;
+}
+
+:root.dark-mode .booking-errors {
+    background: #3d3a0f;
+    border-color: #6b6810;
+    color: #ffd700;
+}
+
+:root.dark-mode .error-message {
+    color: #ff6b6b;
+}
+
+/* Search and Filter Sections */
+:root.dark-mode .filter-section,
+:root.dark-mode .search-box {
+    background: #2d2d2d;
+}
+
+/* Vehicle grid items */
+:root.dark-mode .vehicle-card,
+:root.dark-mode .listing-card {
+    background: #2d2d2d;
+    border-color: #404040;
+}
+
+:root.dark-mode .vehicle-card:hover,
+:root.dark-mode .listing-card:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-color: #5578a0;
+}
+
+/* Dropdowns and Select */
+:root.dark-mode select option {
+    background: #2d2d2d;
+    color: #e0e0e0;
+}
+
+/* Scrollbar dark mode */
+:root.dark-mode ::-webkit-scrollbar {
+    background: #1a1a1a;
+}
+
+:root.dark-mode ::-webkit-scrollbar-track {
+    background: #262626;
+}
+
+:root.dark-mode ::-webkit-scrollbar-thumb {
+    background: #404040;
+}
+
+:root.dark-mode ::-webkit-scrollbar-thumb:hover {
+    background: #505050;
+}
+
+/* Reservation confirmation */
+:root.dark-mode .confirmation-card {
+    background: #2d2d2d;
+    border-color: #404040;
+}
+
+:root.dark-mode .code-display {
+    background: #262626;
+    border-color: #404040;
+}
+
+:root.dark-mode .code-box {
+    background: #262626;
+    border-left-color: #7b9cbd;
+}
+
+/* Smooth transition for theme changes */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+button, a {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}

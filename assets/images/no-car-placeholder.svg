@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="240" viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8e8e8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="240" fill="url(#bgGradient)"/>
+  
+  <!-- Car icon -->
+  <g transform="translate(200, 120)">
+    <!-- Car body -->
+    <ellipse cx="0" cy="20" rx="70" ry="30" fill="#ddd" opacity="0.5"/>
+    
+    <!-- Car main shape -->
+    <rect x="-60" y="-10" width="120" height="35" rx="5" fill="#ccc"/>
+    
+    <!-- Car top -->
+    <rect x="-35" y="-30" width="70" height="22" rx="3" fill="#bbb"/>
+    
+    <!-- Windows -->
+    <rect x="-30" y="-27" width="20" height="12" rx="2" fill="#e0e0e0" opacity="0.6"/>
+    <rect x="10" y="-27" width="20" height="12" rx="2" fill="#e0e0e0" opacity="0.6"/>
+    
+    <!-- Wheels -->
+    <circle cx="-35" cy="28" r="12" fill="#999"/>
+    <circle cx="35" cy="28" r="12" fill="#999"/>
+    <circle cx="-35" cy="28" r="8" fill="#666"/>
+    <circle cx="35" cy="28" r="8" fill="#666"/>
+    
+    <!-- Door line -->
+    <line x1="0" y1="-10" x2="0" y2="25" stroke="#999" stroke-width="1" opacity="0.5"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="200" font-family="Arial, sans-serif" font-size="16" fill="#999" text-anchor="middle">
+    Image non disponible
+  </text>
+</svg>

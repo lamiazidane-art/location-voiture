@@ -1,0 +1,10 @@
+2026-04-12 23:25:21 - POST received
+2026-04-12 23:25:21 - DATA: nom=LAMIA ZIDANE, email=lamiazidane213@gmail.com, tel=0552417052
+2026-04-12 23:25:21 - PRIX CALCULATION: prix_jour=400.00, nbJours=11, total=4400
+2026-04-12 23:25:21 - SUCCESS: code=BSM-E22C01, id=2
+2026-04-12 23:25:23 - REDIRECT TO: http://localhost/location/views/reservations/confirmation.php?code=BSM-E22C01&id=2
+2026-04-12 23:25:44 - POST received
+2026-04-12 23:25:44 - DATA: nom=LAMIA ZIDANE, email=lamiazidane213@gmail.com, tel=0552417052
+2026-04-12 23:25:44 - PRIX CALCULATION: prix_jour=400.00, nbJours=10, total=4000
+2026-04-12 23:25:44 - SUCCESS: code=BSM-5F8ACC, id=3
+2026-04-12 23:25:46 - REDIRECT TO: http://localhost/location/views/reservations/confirmation.php?code=BSM-5F8ACC&id=3
